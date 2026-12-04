@@ -1,3 +1,7 @@
+"""Sell a comb to a bald man, in one line — a make.fun entry.
+
+Writes the pitch line to entry.txt.
+"""
 import os
 
 TEXT = "Sir, this comb isn't for your hair — it's a $9 back-scratcher, scalp massager, and pocket-sized reminder that you, unlike me, never have a bad hair day."
